@@ -21,6 +21,7 @@ function createBot() {
       setTimeout(() => bot.setControlState('jump', false), 500);
     }, 15000);
   });
+    bot.on('kicked', (reason) => console.log('Kicked for:', reason));
 
   bot.on('end', () => {
     console.log('Disconnected. Reconnecting in 10 seconds...');
